@@ -1,0 +1,77 @@
+/* CreateDiscussionPage.css */
+.create-page { padding: 2rem 0 3rem; }
+
+.create-header { margin-bottom: 2rem; }
+.create-header h1 { font-size: 1.75rem; font-weight: 800; color: var(--gray-800); }
+.create-header p { color: var(--gray-500); margin-top: 0.25rem; }
+
+.create-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.create-form-card { padding: 2rem; }
+
+.char-count {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  display: block;
+  text-align: right;
+  margin-top: 0.25rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+
+.tips-card {
+  padding: 1.5rem;
+  position: sticky;
+  top: 80px;
+}
+
+.tips-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-700);
+  margin-bottom: 1rem;
+}
+
+.tips-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.preview-box {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: 10px;
+  padding: 1rem;
+  min-height: 60px;
+}
+
+.preview-box h4 {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .create-layout { grid-template-columns: 1fr; }
+  .tips-card { position: static; }
+}
